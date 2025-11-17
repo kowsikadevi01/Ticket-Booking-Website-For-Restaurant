@@ -1,0 +1,680 @@
+[15-Sep-2025 10:21:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'customer_name' in 'field list' in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:24
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(24): PDO->query('SELECT id, cust...')
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 24
+[15-Sep-2025 10:23:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'customer_name' in 'field list' in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:22
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(22): PDO->query('SELECT id, cust...')
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 22
+[15-Sep-2025 10:27:31 UTC] PHP Warning:  Undefined variable $pdo_orders in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 21
+[15-Sep-2025 10:27:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 21
+[15-Sep-2025 10:28:12 UTC] PHP Warning:  Undefined variable $pdo_orders in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 26
+[15-Sep-2025 10:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 26
+[15-Sep-2025 10:47:47 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'updated_at' in 'field list' in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:32
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(32): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 32
+[15-Sep-2025 11:01:31 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[15-Sep-2025 11:01:37 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[15-Sep-2025 11:01:43 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[15-Sep-2025 11:01:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[15-Sep-2025 11:08:32 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[15-Sep-2025 11:08:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[15-Sep-2025 11:08:45 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[18-Sep-2025 09:48:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[18-Sep-2025 09:48:20 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'status' at row 1 in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php:33
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php(33): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 33
+[19-Sep-2025 05:00:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'aw.order_no' in 'field list' in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/home.php:24
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/home.php(24): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/home.php on line 24
+[19-Sep-2025 05:00:18 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'aw.order_no' in 'field list' in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/home.php:24
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/home.php(24): PDOStatement->execute(Array)
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/home.php on line 24
+[23-Sep-2025 10:15:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[23-Sep-2025 10:15:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[23-Sep-2025 10:15:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[23-Sep-2025 10:15:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[23-Sep-2025 10:15:49 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[23-Sep-2025 10:15:49 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[23-Sep-2025 10:15:53 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[24-Sep-2025 07:43:43 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[24-Sep-2025 07:55:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[24-Sep-2025 09:35:43 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[24-Sep-2025 10:13:54 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:00 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:24 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:53:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:53:32 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 138
+[25-Sep-2025 07:54:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:54:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:21 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:27 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:55:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:55:58 UTC] PHP Warning:  require(/home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/vendor/autoload.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php on line 5
+[25-Sep-2025 07:55:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php:5
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/update_order_status.php(13): require()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php on line 5
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:25 UTC] PHP Warning:  require(/home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/vendor/autoload.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php on line 5
+[25-Sep-2025 07:56:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php:5
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/update_order_status.php(13): require()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php on line 5
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:56:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:16 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:19 UTC] PHP Warning:  require(/home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/vendor/autoload.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php on line 5
+[25-Sep-2025 07:57:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php:5
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/update_order_status.php(13): require()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/mailer.php on line 5
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:57:25 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:35 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:58:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:10 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 96
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined variable $status_filter in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:31 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:31 UTC] PHP Warning:  Undefined variable $search in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:31 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined variable $status_filter in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:39 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:39 UTC] PHP Warning:  Undefined variable $search in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:39 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined variable $status_filter in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:44 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:44 UTC] PHP Warning:  Undefined variable $search in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 07:59:44 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined variable $status_filter in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:04 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:04 UTC] PHP Warning:  Undefined variable $search in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:04 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined variable $status_filter in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:11 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:11 UTC] PHP Warning:  Undefined variable $search in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:11 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined variable $status_filter in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:14 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:14 UTC] PHP Warning:  Undefined variable $search in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:14 UTC] PHP Deprecated:  urlencode(): Passing null to parameter #1 ($string) of type string is deprecated in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 177
+[25-Sep-2025 08:00:23 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:23 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:23 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 126
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[25-Sep-2025 08:00:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 05:12:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 05:12:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 05:12:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 05:12:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 05:12:45 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 05:12:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 05:12:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 05:12:46 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 05:13:13 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 05:13:19 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 05:13:26 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 05:13:26 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 05:13:26 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 05:13:26 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 06:01:17 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:01:17 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:01:17 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:01:17 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:01:28 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:01:28 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:01:28 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:01:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:06:19 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:06:23 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:07:01 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 06:37:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:37:55 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:41:53 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:41:53 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:29 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/assigned.php on line 144
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 06:43:57 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:18 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[26-Sep-2025 07:06:19 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 07:06:19 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[26-Sep-2025 07:06:19 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/completed.php on line 68
+[29-Sep-2025 05:30:14 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[29-Sep-2025 09:40:49 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 123
+[29-Sep-2025 11:33:34 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[30-Sep-2025 07:24:45 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:26:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 139
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:30:36 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:06 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:31:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:32:37 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:07 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:33:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:08 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:34:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 155
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 05:35:39 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:19:02 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:19:02 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:30:58 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:30:58 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:09 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:31:56 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:03 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:22 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 06:32:47 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154
+[02-Oct-2025 07:32:38 UTC] PHP Warning:  Undefined array key "total_quantity" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/dispatch/ongoing.php on line 154

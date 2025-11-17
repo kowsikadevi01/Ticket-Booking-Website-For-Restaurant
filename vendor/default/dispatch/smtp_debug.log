@@ -1,0 +1,2310 @@
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Thu, 25 Sep 2025 13:30:11 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: RCPT TO:<sakthirk21721@gmail.com>
+
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: DATA
+
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Date: Thu, 25 Sep 2025 08:00:11 +0000
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: To: sakthirk21721@gmail.com
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Subject: Order #18696 Status Update
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Message-ID: <EFX5lz7AE1iPwLfTBFhP3gsXs8T9qy1TO9HkZjYdg@vcodes.hotelpavieshpark.in>
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Hello Sakthi,
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Your order #18696 is now 'Completed'.
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: Team Designer MG
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: .
+
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 250 OK id=1v1gtf-00000000h2h-1Guw
+
+2025-09-25 08:00:11 [1] CLIENT -> SERVER: QUIT
+
+2025-09-25 08:00:11 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-09-25 08:00:22 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Thu, 25 Sep 2025 13:30:22 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-25 08:00:22 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-25 08:00:22 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-25 08:00:22 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-25 08:00:22 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-25 08:00:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-25 08:00:22 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-25 08:00:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-25 08:00:22 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-25 08:00:22 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-25 08:00:22 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-25 08:00:22 [1] CLIENT -> SERVER: RCPT TO:<jithuofficial1124@gmail.com>
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: DATA
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Date: Thu, 25 Sep 2025 08:00:22 +0000
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: To: jithuofficial1124@gmail.com
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Subject: Order #18684 Status Update
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Message-ID: <FmQoc3cEOOokaT7lqZtZPaNZSgmSiBYK8rs12I95kQ@vcodes.hotelpavieshpark.in>
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Hello Surjith,
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Your order #18684 is now 'Completed'.
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Team Designer MG
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: .
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 250 OK id=1v1gtr-00000000h3G-1AEa
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: QUIT
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Thu, 25 Sep 2025 13:30:23 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: RCPT TO:<spdurga24@gmail.com>
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: DATA
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Date: Thu, 25 Sep 2025 08:00:23 +0000
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: To: spdurga24@gmail.com
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Subject: Order #18679 Status Update
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Message-ID: <0mt9RsEstjvmn4aAcwBwCKPPlg3poluyWXunm5DRU@vcodes.hotelpavieshpark.in>
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Hello Durga,
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Your order #18679 is now 'Completed'.
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: Team Designer MG
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: 
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: .
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 250 OK id=1v1gtr-00000000h3N-2gTc
+
+2025-09-25 08:00:23 [1] CLIENT -> SERVER: QUIT
+
+2025-09-25 08:00:23 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Fri, 26 Sep 2025 10:43:17 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: RCPT TO:<rameshe280@gmail.com>
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: DATA
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Date: Fri, 26 Sep 2025 05:13:17 +0000
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: To: rameshe280@gmail.com
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Subject: Order #18959 Status Update
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Message-ID: <dd3LeztIM6j0nSoSpofrnaAvyTMCTRwm0ywy6fpe4sc@vcodes.hotelpavieshpark.in>
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Hello Vidya,
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Your order #18959 is now 'Progress'.
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: Team Designer MG
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: .
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 250 OK id=1v20li-000000012ye-147r
+
+2025-09-26 05:13:17 [1] CLIENT -> SERVER: QUIT
+
+2025-09-26 05:13:17 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Fri, 26 Sep 2025 10:43:23 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: RCPT TO:<rameshe280@gmail.com>
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: DATA
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Date: Fri, 26 Sep 2025 05:13:23 +0000
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: To: rameshe280@gmail.com
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Subject: Order #18959 Status Update
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Message-ID: <mOP6WUYqt9XnVm1DfPlFjQihMv5kz8TViF19JN1mo@vcodes.hotelpavieshpark.in>
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Hello Vidya,
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Your order #18959 is now 'Completed'.
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: Team Designer MG
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: 
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: .
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 250 OK id=1v20lo-000000012yv-29bg
+
+2025-09-26 05:13:23 [1] CLIENT -> SERVER: QUIT
+
+2025-09-26 05:13:23 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-09-26 06:01:24 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Fri, 26 Sep 2025 11:31:24 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-26 06:01:24 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-26 06:01:24 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-26 06:01:24 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-26 06:01:24 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-26 06:01:24 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 06:01:24 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-26 06:01:24 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 06:01:24 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-26 06:01:24 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 06:01:24 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-26 06:01:24 [1] CLIENT -> SERVER: RCPT TO:<dharanimuthusamysd@gmail.com>
+
+2025-09-26 06:01:25 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: DATA
+
+2025-09-26 06:01:25 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Date: Fri, 26 Sep 2025 06:01:24 +0000
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: To: dharanimuthusamysd@gmail.com
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Subject: Order #9003 Status Update
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Message-ID: <mLGeM2wsmTEeh42xYXRIlJqxZrbhvE349b7DmLDyYU@vcodes.hotelpavieshpark.in>
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Hello Dharani,
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Your order #9003 is now 'Progress'.
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: Team Designer MG
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: .
+
+2025-09-26 06:01:25 [2] SERVER -> CLIENT: 250 OK id=1v21WI-0000000147H-0tMv
+
+2025-09-26 06:01:25 [1] CLIENT -> SERVER: QUIT
+
+2025-09-26 06:01:25 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Fri, 26 Sep 2025 11:36:28 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: RCPT TO:<dharanimuthusamysd@gmail.com>
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: DATA
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Date: Fri, 26 Sep 2025 06:06:28 +0000
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: To: dharanimuthusamysd@gmail.com
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Subject: Order #9003 Status Update
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Message-ID: <kuNcGRZj9F300XERoNd3i0DW081k6UkaVsLSzBH4@vcodes.hotelpavieshpark.in>
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Hello Dharani,
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Your order #9003 is now 'Completed'.
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: .
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 250 OK id=1v21bB-000000014Df-2ArH
+
+2025-09-26 06:06:28 [1] CLIENT -> SERVER: QUIT
+
+2025-09-26 06:06:28 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Fri, 26 Sep 2025 12:13:55 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: [credentials hidden]
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 250 OK
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: RCPT TO:<girinathc17@gmail.com>
+
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: DATA
+
+2025-09-26 06:43:55 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Date: Fri, 26 Sep 2025 06:43:55 +0000
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: To: girinathc17@gmail.com
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Subject: Order #18965 Status Update
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Message-ID: <YeGxZjn9UZkAdjdIPzJBenAmjj9W7rj5DyE72VKA0@vcodes.hotelpavieshpark.in>
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Hello Girinath,
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Your order #18965 is now 'Progress'.
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Thanks,
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: 
+
+2025-09-26 06:43:55 [1] CLIENT -> SERVER: .
+
+2025-09-26 06:43:56 [2] SERVER -> CLIENT: 250 OK id=1v22BQ-0000000156y-3u7H
+
+2025-09-26 06:43:56 [1] CLIENT -> SERVER: QUIT
+
+2025-09-26 06:43:56 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Sat, 04 Oct 2025 10:16:34 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: RCPT TO:<pavi.pinky6@gmail.com>
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: DATA
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Date: Sat, 4 Oct 2025 04:46:34 +0000
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: To: pavi.pinky6@gmail.com
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Subject: Order #19460 Status Update
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Message-ID: <uKaxAKU6uUyWjZZSHyRj5KqS45lQepWJ2DCJPMHb5A@vcodes.hotelpavieshpark.in>
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Hello Pavithra,
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Your order #19460 is now 'Progress'.
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: .
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 250 OK id=1v4uAH-00000002cif-2ILx
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: QUIT
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Sat, 04 Oct 2025 10:16:34 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:34 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-04 04:46:34 [1] CLIENT -> SERVER: RCPT TO:<ddharshini337@gmail.com>
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: DATA
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Date: Sat, 4 Oct 2025 04:46:34 +0000
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: To: ddharshini337@gmail.com
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Subject: Order #19462 Status Update
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Message-ID: <x0ALhVHkK8XvchBgZCbRSM8oVaRt2c71yowpZTVfcM@vcodes.hotelpavieshpark.in>
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Hello Priya,
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Your order #19462 is now 'Progress'.
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: .
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 250 OK id=1v4uAI-00000002cik-0sHF
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: QUIT
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Sat, 04 Oct 2025 10:16:35 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: RCPT TO:<karthikrockz998@gmail.com>
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: DATA
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Date: Sat, 4 Oct 2025 04:46:35 +0000
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: To: karthikrockz998@gmail.com
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Subject: Order #19463 Status Update
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Message-ID: <n6j7ON1lqcp9oFErsy4JTYsfOfFWBRtWOqkRExxxkgw@vcodes.hotelpavieshpark.in>
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Hello Karthik,
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Your order #19463 is now 'Progress'.
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: .
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 250 OK id=1v4uAI-00000002cip-1z7T
+
+2025-10-04 04:46:35 [1] CLIENT -> SERVER: QUIT
+
+2025-10-04 04:46:35 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Sat, 04 Oct 2025 10:16:47 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: RCPT TO:<pavi.pinky6@gmail.com>
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: DATA
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Date: Sat, 4 Oct 2025 04:46:47 +0000
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: To: pavi.pinky6@gmail.com
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Subject: Order #19460 Status Update
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Message-ID: <OiKEK8fM5fi7D8dD1wSlpvseMdc2ssx04M1zbVOfmo@vcodes.hotelpavieshpark.in>
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Hello Pavithra,
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Your order #19460 is now 'Completed'.
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: .
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 250 OK id=1v4uAV-00000002cj9-0T66
+
+2025-10-04 04:46:47 [1] CLIENT -> SERVER: QUIT
+
+2025-10-04 04:46:47 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Sat, 04 Oct 2025 10:16:48 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: RCPT TO:<ddharshini337@gmail.com>
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: DATA
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Date: Sat, 4 Oct 2025 04:46:48 +0000
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: To: ddharshini337@gmail.com
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Subject: Order #19462 Status Update
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Message-ID: <qK2QA1Bx7oQGNtohhIM95BHlRIif5OPUqM1VkXXOGU@vcodes.hotelpavieshpark.in>
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Hello Priya,
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Your order #19462 is now 'Completed'.
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: .
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250 OK id=1v4uAV-00000002cjF-1vy7
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: QUIT
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Sat, 04 Oct 2025 10:16:48 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: RCPT TO:<karthikrockz998@gmail.com>
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: DATA
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Date: Sat, 4 Oct 2025 04:46:48 +0000
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: To: karthikrockz998@gmail.com
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Subject: Order #19463 Status Update
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Message-ID: <GIRF9dBunnIYsN18APYrooE1XIGVgSJb1oXYE10@vcodes.hotelpavieshpark.in>
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Hello Karthik,
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Your order #19463 is now 'Completed'.
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: 
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: .
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 250 OK id=1v4uAV-00000002cjN-3Tea
+
+2025-10-04 04:46:48 [1] CLIENT -> SERVER: QUIT
+
+2025-10-04 04:46:48 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-07 09:45:20 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Tue, 07 Oct 2025 15:15:20 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-07 09:45:20 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-07 09:45:20 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-07 09:45:20 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-07 09:45:20 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-07 09:45:20 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-07 09:45:20 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-07 09:45:20 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-07 09:45:20 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-07 09:45:20 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-07 09:45:20 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-07 09:45:20 [1] CLIENT -> SERVER: RCPT TO:<pugazhnan2327@gmail.com>
+
+2025-10-07 09:45:21 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: DATA
+
+2025-10-07 09:45:21 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Date: Tue, 7 Oct 2025 09:45:20 +0000
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: To: pugazhnan2327@gmail.com
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Subject: Order #19740 Status Update
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Message-ID: <p9v2if1i1l7wJbSD2rLUMXZu6n8ZdnwYQz7etcniwo@vcodes.hotelpavieshpark.in>
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Hello Pugazh,
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Your order #19740 is now 'Progress'.
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: .
+
+2025-10-07 09:45:21 [2] SERVER -> CLIENT: 250 OK id=1v64G2-00000004KVG-13nh
+
+2025-10-07 09:45:21 [1] CLIENT -> SERVER: QUIT
+
+2025-10-07 09:45:21 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-07 09:45:30 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Tue, 07 Oct 2025 15:15:30 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-07 09:45:30 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-07 09:45:30 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-07 09:45:30 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-07 09:45:30 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-07 09:45:30 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-07 09:45:30 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-07 09:45:30 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-07 09:45:30 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-07 09:45:30 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-07 09:45:30 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-07 09:45:30 [1] CLIENT -> SERVER: RCPT TO:<pugazhnan2327@gmail.com>
+
+2025-10-07 09:45:31 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: DATA
+
+2025-10-07 09:45:31 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Date: Tue, 7 Oct 2025 09:45:30 +0000
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: To: pugazhnan2327@gmail.com
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Subject: Order #19740 Status Update
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Message-ID: <UL2z9BGhu42GfVoAk1pQYvZxtKqZt2O19mzfMZ8VGk@vcodes.hotelpavieshpark.in>
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Hello Pugazh,
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Your order #19740 is now 'Completed'.
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: 
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: .
+
+2025-10-07 09:45:31 [2] SERVER -> CLIENT: 250 OK id=1v64GC-00000004KVg-1pCh
+
+2025-10-07 09:45:31 [1] CLIENT -> SERVER: QUIT
+
+2025-10-07 09:45:31 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:13:23 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:43:23 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:13:23 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:13:23 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:13:23 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:13:23 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:13:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:23 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:13:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:23 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:13:23 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:23 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:13:23 [1] CLIENT -> SERVER: RCPT TO:<shurveshbatminton@gmail.com>
+
+2025-10-08 04:13:24 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:13:24 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:13:23 +0000
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: To: shurveshbatminton@gmail.com
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Subject: Order #19803 Status Update
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Message-ID: <yaa2b679UipY3k4PnQd83KPeCntPkMV2Vl1qSvicMAU@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Hello Shurvesh,
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Your order #19803 is now 'Progress'.
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:13:24 [2] SERVER -> CLIENT: 250 OK id=1v6LYM-00000004im9-0pdT
+
+2025-10-08 04:13:24 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:13:24 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:13:31 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:43:31 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:13:31 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:13:31 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:13:31 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:13:31 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:13:31 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:31 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:13:31 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:31 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:13:31 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:31 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:13:31 [1] CLIENT -> SERVER: RCPT TO:<dayalvinoth@gmail.com>
+
+2025-10-08 04:13:32 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:13:32 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:13:31 +0000
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: To: dayalvinoth@gmail.com
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Subject: Order #19800 Status Update
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Message-ID: <bWwhd8hIqgL40Lp5agIW3d8zdgROm1bt2hD5gJ30@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Hello Karpagaraj,
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Your order #19800 is now 'Progress'.
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:13:32 [2] SERVER -> CLIENT: 250 OK id=1v6LYU-00000004imN-1gDy
+
+2025-10-08 04:13:32 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:13:32 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:43:38 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: RCPT TO:<momhammedshibili77@gmail.com>
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:13:38 +0000
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: To: momhammedshibili77@gmail.com
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Subject: Order #19809 Status Update
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Message-ID: <x80KvkG64c5BdhDpZdq0UTM92Na41Pa5nAGGOUVhNJA@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Hello Mohammed,
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Your order #19809 is now 'Progress'.
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 250 OK id=1v6LYa-00000004imW-2t0H
+
+2025-10-08 04:13:38 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:13:38 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:43:50 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: RCPT TO:<shurveshbatminton@gmail.com>
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:13:50 +0000
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: To: shurveshbatminton@gmail.com
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Subject: Order #19803 Status Update
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Message-ID: <6ddHyPg9snVgVo5oxVnmlMpdWtygMd108PG9Zoyc@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Hello Shurvesh,
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Your order #19803 is now 'Completed'.
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 250 OK id=1v6LYm-00000004imy-1mee
+
+2025-10-08 04:13:50 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:13:50 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:44:00 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: RCPT TO:<momhammedshibili77@gmail.com>
+
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:14:00 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:14:00 +0000
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: To: momhammedshibili77@gmail.com
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Subject: Order #19809 Status Update
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Message-ID: <e0qo3VdJwMmRp2RMK5LdCbSTGJk2eRAyCFg4d4GglM@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Hello Mohammed,
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Your order #19809 is now 'Completed'.
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:00 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:14:01 [2] SERVER -> CLIENT: 250 OK id=1v6LYx-00000004inW-0Q10
+
+2025-10-08 04:14:01 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:14:01 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:44:02 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: RCPT TO:<dayalvinoth@gmail.com>
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:14:02 +0000
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: To: dayalvinoth@gmail.com
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Subject: Order #19800 Status Update
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Message-ID: <hHIoMJEnClT6rlrU3QTLtCMDduOELINh2gV80lpODc@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Hello Karpagaraj,
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Your order #19800 is now 'Completed'.
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 250 OK id=1v6LYy-00000004inn-2LZM
+
+2025-10-08 04:14:02 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:14:02 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:45:15 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: RCPT TO:<momhammedshibili77@gmail.com>
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:15:15 +0000
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: To: momhammedshibili77@gmail.com
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Subject: Order #19809 Status Update
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Message-ID: <aWe4ObU6vrJbpmHWoEre6JvaE6DgLVBvUholtKocfg@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Hello Mohammed,
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Your order #19809 is now 'Progress'.
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 250 OK id=1v6La9-00000004iq0-49Z1
+
+2025-10-08 04:15:15 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:15:15 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 04:15:19 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 09:45:19 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 04:15:19 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 04:15:19 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 04:15:19 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 04:15:19 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 04:15:19 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:15:19 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 04:15:19 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 04:15:19 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 04:15:19 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:15:19 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 04:15:19 [1] CLIENT -> SERVER: RCPT TO:<momhammedshibili77@gmail.com>
+
+2025-10-08 04:15:20 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 04:15:20 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 04:15:19 +0000
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: To: momhammedshibili77@gmail.com
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Subject: Order #19809 Status Update
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Message-ID: <tYwlSG7uW69YWmQxuh9lccUk6yUaRh07IZJDnuyw7U@vcodes.hotelpavieshpark.in>
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Hello Mohammed,
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Your order #19809 is now 'Completed'.
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: 
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: .
+
+2025-10-08 04:15:20 [2] SERVER -> CLIENT: 250 OK id=1v6LaE-00000004iqC-0w3b
+
+2025-10-08 04:15:20 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 04:15:20 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 10:56:22 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: RCPT TO:<shurveshbatminton@gmail.com>
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 05:26:22 +0000
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: To: shurveshbatminton@gmail.com
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Subject: Order #19803 Status Update
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Message-ID: <GK0pc144B7ABWdVye9JYEnE8vPbBqr7zWa0ipNOWCc@vcodes.hotelpavieshpark.in>
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Hello Shurvesh,
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Your order #19803 is now 'Progress'.
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: .
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 250 OK id=1v6Mgy-00000004l5I-3mO3
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 10:56:22 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:22 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 05:26:22 [1] CLIENT -> SERVER: RCPT TO:<dayalvinoth@gmail.com>
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 05:26:22 +0000
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: To: dayalvinoth@gmail.com
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Subject: Order #19800 Status Update
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Message-ID: <qflBOODVqocpfH2cTyRnyuQbUsv0lWBOHbYWn04bBI@vcodes.hotelpavieshpark.in>
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Hello Karpagaraj,
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Your order #19800 is now 'Progress'.
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: .
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 250 OK id=1v6Mgz-00000004l5N-13Dc
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 10:56:23 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: RCPT TO:<momhammedshibili77@gmail.com>
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 05:26:23 +0000
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: To: momhammedshibili77@gmail.com
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Subject: Order #19809 Status Update
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Message-ID: <yV7kxYCKUACYtQSY9dJLmbKBpIWgDQX8IVCFSezCQ@vcodes.hotelpavieshpark.in>
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Hello Mohammed,
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Your order #19809 is now 'Progress'.
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: .
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 250 OK id=1v6Mgz-00000004l5X-30Gf
+
+2025-10-08 05:26:23 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 05:26:23 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 05:26:41 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 10:56:41 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 05:26:41 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 05:26:41 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 05:26:41 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 05:26:41 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 05:26:41 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:41 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 05:26:41 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:41 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 05:26:41 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:41 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 05:26:41 [1] CLIENT -> SERVER: RCPT TO:<shurveshbatminton@gmail.com>
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 05:26:41 +0000
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: To: shurveshbatminton@gmail.com
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Subject: Order #19803 Status Update
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Message-ID: <O8UEsXExRegNlXagPNLXvPt5U1sBziCjyoCymAoWfk@vcodes.hotelpavieshpark.in>
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Hello Shurvesh,
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Your order #19803 is now 'Completed'.
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: .
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250 OK id=1v6MhI-00000004l6A-1MTI
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 10:56:42 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: RCPT TO:<momhammedshibili77@gmail.com>
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 05:26:42 +0000
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: To: momhammedshibili77@gmail.com
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Subject: Order #19809 Status Update
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Message-ID: <RtpW9YxNUzrd7MbjkbOAyTZrkG42NNIYKb5AwZK3vU@vcodes.hotelpavieshpark.in>
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Hello Mohammed,
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Your order #19809 is now 'Completed'.
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: .
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250 OK id=1v6MhI-00000004l6H-2dbw
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 220-server.vticket.in ESMTP Exim 4.98.2 #2 Wed, 08 Oct 2025 10:56:42 +0530 
+220-We do not authorize the use of this system to transport unsolicited, 
+220 and/or bulk e-mail.
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: EHLO vcodes.hotelpavieshpark.in
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250-server.vticket.in Hello vcodes.hotelpavieshpark.in [103.91.187.131]
+250-SIZE 52428800
+250-LIMITS MAILMAX=1000 RCPTMAX=50000
+250-8BITMIME
+250-PIPELINING
+250-PIPECONNECT
+250-AUTH PLAIN LOGIN
+250 HELP
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: AUTH LOGIN
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: [credentials hidden]
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 235 Authentication succeeded
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: MAIL FROM:<noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:42 [2] SERVER -> CLIENT: 250 OK
+
+2025-10-08 05:26:42 [1] CLIENT -> SERVER: RCPT TO:<dayalvinoth@gmail.com>
+
+2025-10-08 05:26:43 [2] SERVER -> CLIENT: 250 Accepted
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: DATA
+
+2025-10-08 05:26:43 [2] SERVER -> CLIENT: 354 Enter message, ending with "." on a line by itself
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Date: Wed, 8 Oct 2025 05:26:42 +0000
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: To: dayalvinoth@gmail.com
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: From: MG-Orders <noreplyvfran@hotelpavieshpark.in>
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Subject: Order #19800 Status Update
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Message-ID: <hJbFp0dSHPp4BiCn5bmDgryycu0UuHmhHVR6gkoAuKk@vcodes.hotelpavieshpark.in>
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: MIME-Version: 1.0
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Content-Type: text/plain; charset=iso-8859-1
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Hello Karpagaraj,
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Your order #19800 is now 'Completed'.
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Thanks,
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: Team Dispatch MG
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: 
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: .
+
+2025-10-08 05:26:43 [2] SERVER -> CLIENT: 250 OK id=1v6MhJ-00000004l6T-1ZIC
+
+2025-10-08 05:26:43 [1] CLIENT -> SERVER: QUIT
+
+2025-10-08 05:26:43 [2] SERVER -> CLIENT: 221 server.vticket.in closing connection
+

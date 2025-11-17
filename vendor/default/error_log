@@ -1,0 +1,358 @@
+[25-Aug-2025 06:09:15 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:09:17 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:09:24 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:20:26 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:20:28 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:20:30 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:25:17 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/register.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:25:19 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/register.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:25:30 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/register.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:25:31 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/register.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:31:12 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/register.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:36:28 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 06:36:30 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 08:22:07 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 08:22:21 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 08:56:51 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[25-Aug-2025 09:18:23 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 11
+[25-Aug-2025 09:18:33 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 11
+[25-Aug-2025 09:35:36 UTC] PHP Fatal error:  Uncaught Error: Class "mysqli" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 11
+[25-Aug-2025 11:29:27 UTC] PHP Warning:  Undefined array key "email" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 28
+[25-Aug-2025 11:39:16 UTC] PHP Warning:  Undefined array key "email" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 28
+[25-Aug-2025 11:39:21 UTC] PHP Warning:  Undefined array key "email" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 28
+[25-Aug-2025 12:27:31 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 12:27:37 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 12:27:37 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 12:35:03 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 13:03:46 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 13:14:47 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 13:16:02 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 13:16:11 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[25-Aug-2025 13:16:30 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 3
+[26-Aug-2025 05:10:49 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 7
+[26-Aug-2025 05:10:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php:1) in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 8
+[26-Aug-2025 05:11:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 7
+[26-Aug-2025 05:11:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php:1) in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 8
+[26-Aug-2025 06:39:17 UTC] PHP Parse error:  syntax error, unexpected token "use" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 45
+[26-Aug-2025 06:39:20 UTC] PHP Parse error:  syntax error, unexpected token "use" in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/send_verification.php on line 45
+[26-Aug-2025 06:40:04 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 06:40:06 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 06:40:10 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 06:46:06 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 06:46:08 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 06:46:11 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(3): require_once()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 07:06:08 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:11 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:19 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:20 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:20 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:21 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:22 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:22 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:22 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:26 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:26 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:29 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:29 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:29 UTC] PHP Warning:  require_once(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:06:29 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 5
+[26-Aug-2025 07:10:19 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:19 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:21 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:24 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:26 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:26 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:26 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:27 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:28 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:10:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:11:25 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:11:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:11:27 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:11:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:13:05 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:13:05 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:13:07 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:13:07 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 4
+[26-Aug-2025 07:13:59 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 7
+[26-Aug-2025 07:13:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 7
+[26-Aug-2025 07:16:12 UTC] PHP Warning:  require(db_config_.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 7
+[26-Aug-2025 07:16:12 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'db_config_.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php on line 7
+[26-Aug-2025 07:17:26 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(7): require()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 07:17:34 UTC] PHP Fatal error:  Uncaught Error: Class "PDO" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php:8
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/verify_code.php(7): require()
+#1 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/db_config.php on line 8
+[26-Aug-2025 09:12:47 UTC] PHP Warning:  Undefined variable $conn in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php on line 9
+[26-Aug-2025 09:12:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php on line 9
+[26-Aug-2025 09:12:52 UTC] PHP Warning:  Undefined variable $conn in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php on line 9
+[26-Aug-2025 09:12:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php on line 9
+[26-Aug-2025 09:25:23 UTC] PHP Warning:  Undefined variable $result in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php on line 29
+[26-Aug-2025 09:25:23 UTC] PHP Warning:  Attempt to read property "num_rows" on null in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/manager.php on line 29
+[26-Aug-2025 10:18:07 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 340
+[26-Aug-2025 10:18:15 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 340
+[26-Aug-2025 10:18:18 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 340
+[26-Aug-2025 10:18:18 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'your_username'@'localhost' (using password: YES) in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:356
+Stack trace:
+#0 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php(356): mysqli->__construct('localhost', 'your_username', Object(SensitiveParameterValue), 'your_database')
+#1 /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php(408): dbConnect()
+#2 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 356
+[26-Aug-2025 11:35:22 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:67
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 67
+[26-Aug-2025 11:35:41 UTC] PHP Fatal error:  Uncaught Error: Class "PHPMailer" not found in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:67
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 67
+[26-Aug-2025 11:39:39 UTC] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 7
+[26-Aug-2025 11:39:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 7
+[26-Aug-2025 11:39:51 UTC] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 7
+[26-Aug-2025 11:39:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 7
+[26-Aug-2025 11:40:04 UTC] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 7
+[26-Aug-2025 11:40:04 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 7
+[26-Aug-2025 11:43:42 UTC] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 10
+[26-Aug-2025 11:43:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 10
+[26-Aug-2025 11:46:53 UTC] PHP Warning:  require(PHPMailer/src/Exception.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 10
+[26-Aug-2025 11:46:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/Exception.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 10
+[26-Aug-2025 11:47:32 UTC] PHP Warning:  require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 11
+[26-Aug-2025 11:47:32 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/PHPMailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 11
+[26-Aug-2025 11:47:37 UTC] PHP Warning:  require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 11
+[26-Aug-2025 11:47:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/PHPMailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 11
+[26-Aug-2025 11:47:50 UTC] PHP Warning:  require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 11
+[26-Aug-2025 11:47:50 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'PHPMailer/src/PHPMailer.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 11
+[26-Aug-2025 11:48:32 UTC] PHP Fatal error:  Cannot use PHPMailer\PHPMailer\PHPMailer as PHPMailer because the name is already in use in /home/hotelpavieshpark/public_html/vcodes.hotelpavieshpark.in/saas/forgot_password.php on line 14
+[26-Aug-2025 11:58:52 UTC] DEBUG: Verification code for user Dharani is 888240
+[26-Aug-2025 11:58:52 UTC] DEBUG: Verification code for user Dharani is 169523
+[26-Aug-2025 11:59:33 UTC] DEBUG: Verification code for user Dharani is 113638

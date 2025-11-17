@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    }
+    .scroll-container {
+      max-height: 70vh;
+      overflow-y: auto;
+      padding-right: 1rem;
+    }
+    .scroll-container::-webkit-scrollbar {
+      width: 6px;
+    }
+    .scroll-container::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+    .scroll-container::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 3px;
+    }
+    .scroll-container::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    .privacy-item {
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: flex-start;
+    }
+    .privacy-item i {
+      margin-top: 4px;
+      margin-right: 10px;
+      color: #3b82f6;
+    }
+    .highlight-box {
+      background-color: #f0f9ff;
+      border-left: 4px solid #3b82f6;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="flex items-center justify-between mb-6">
+      <h1 class="text-3xl font-bold text-blue-600 flex items-center">
+        <i class="fas fa-shield-alt mr-3"></i> Privacy Policy
+      </h1>
+      <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Updated: June 2023</span>
+    </div>
+
+    <!-- Intro -->
+    <p class="text-gray-600 mb-6">We value your privacy. Please review how we collect, use, and protect your information.</p>
+
+    <!-- Scrollable Policy Content -->
+    <div class="scroll-container">
+      <div class="highlight-box">
+        <p class="text-blue-800 font-medium">Your privacy matters to us. This policy explains how we handle your information.</p>
+      </div>
+
+      <div class="text-base space-y-4">
+        <div class="privacy-item">
+          <i class="fas fa-check-circle"></i>
+          <span>Hotel Paviesh Park respects your privacy and is committed to protecting your personal data.</span>
+        </div>
+        <div class="privacy-item">
+          <i class="fas fa-check-circle"></i>
+          <span>Personal information collected for Unlimited Biryani Feast 2.0 ticket booking (name, contact details, payment info) is used only for processing your booking and related communication.</span>
+        </div>
+        <div class="privacy-item">
+          <i class="fas fa-check-circle"></i>
+          <span>We do not share, sell, or disclose your personal data to third parties unless required by law or for essential service providers (e.g., payment processors).</span>
+        </div>
+        <div class="privacy-item">
+          <i class="fas fa-check-circle"></i>
+          <span>By completing your booking, you consent to our collection and use of your information as described in this policy.</span>
+        </div>
+        <div class="privacy-item">
+          <i class="fas fa-check-circle"></i>
+          <span>If you have privacy concerns or data requests, contact us at 
+            <span class="text-blue-600 font-medium">privacy@pavieshpark.com</span> or 
+            <span class="text-blue-600 font-medium">+91 98428 31557</span>.
+          </span>
+        </div>
+        <div class="privacy-item">
+          <i class="fas fa-check-circle"></i>
+          <span>We implement appropriate security measures to keep your data safe throughout your interaction with us.</span>
+        </div>
+      </div>
+
+      <div class="highlight-box mt-6">
+        <div class="flex items-start">
+          <i class="fas fa-info-circle text-blue-500 mt-1 mr-3"></i>
+          <div>
+            <p class="font-semibold text-blue-800 mb-2">Note:</p>
+            <p class="text-sm">By continuing, you acknowledge and agree to our privacy practices as outlined above.</p>
+            <p class="text-sm mt-2 italic text-gray-600">This policy is subject to change without notice.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Button Only -->
+    <div class="mt-8 flex justify-center border-t pt-6">
+      <button 
+       onclick="window.location.href='landing_page.php'"
+        class="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition w-full max-w-sm">
+        Back To Home
+      </button>
+    </div>
+  </div>
+</body>
+</html>

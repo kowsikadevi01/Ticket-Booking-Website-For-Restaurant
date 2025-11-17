@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - VFran SaaS Platform</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Left Panel -->
+    <div class="left-panel">
+      <div class="left-content">
+        <div class="logo">
+          <h1>VFran<span> SaaS</span></h1>
+        </div>
+        <h2>Transform Your Business</h2>
+
+        <div class="features">
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+            <div class="feature-text">
+              <h4>Scale Efficiently</h4>
+              <p>Grow your business with our powerful tools</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-chart-pie"></i></div>
+            <div class="feature-text">
+              <h4>Data-Driven Insights</h4>
+              <p>Make informed decisions with real-time analytics</p>
+            </div>
+          </div>
+          <div class="feature">
+            <div class="feature-icon"><i class="fas fa-lock"></i></div>
+            <div class="feature-text">
+              <h4>Enterprise Security</h4>
+              <p>Your data is protected with bank-level encryption</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial">
+          <p class="testimonial-text">"VFran's platform helped us streamline operations and increase productivity by 45% in just three months."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">KK</div>
+            <div>
+              <h4>KIRAN KUMAR</h4>
+              <p>CEO, OF V-FRAN</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Panel -->
+    <div class="right-panel">
+      <div class="form-header">
+        <h2>Create Your Account</h2>
+        <p>Start your journey with VFran today</p>
+      </div>
+
+      <div id="message" class="message"></div>
+
+      <form id="signupForm">
+        <div class="form-group">
+          <label for="name">User Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your user name" required>
+          <i class="fas fa-user"></i>
+          <div class="username-validation" id="usernameValidation">
+            <span class="valid"><i class="fas fa-check-circle"></i> Username is valid</span>
+            <span class="invalid"><i class="fas fa-times-circle"></i> Username is invalid</span>
+          </div>
+          <div class="validation-rules" id="usernameRules">
+            <p>Username must follow these rules:</p>
+            <ul>
+              <li>Must be between 1 and 30 characters</li>
+              <li>Can only contain letters, numbers, periods, and underscores</li>
+              <li>Cannot contain special characters or spaces</li>
+              <li>Cannot contain only numbers</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Business Email</label>
+          <input type="email" id="email" name="email" placeholder="Enter your business email" required>
+          <i class="fas fa-envelope"></i>
+        </div>
+
+        <div class="form-group">
+          <label for="mobile">Mobile Number</label>
+          <input type="tel" id="mobile" name="mobile" placeholder="Enter your mobile number" required>
+          <i class="fas fa-phone"></i>
+          <div class="mobile-validation" id="mobileValidation">
+            <span class="valid"><i class="fas fa-check-circle"></i> Mobile number is valid</span>
+            <span class="invalid"><i class="fas fa-times-circle"></i> Please enter a valid mobile number</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Create a strong password" required>
+          <i class="fas fa-eye password-toggle" id="passwordToggle"></i>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter your password" required>
+          <i class="fas fa-eye password-toggle" id="confirmPasswordToggle"></i>
+          <div class="password-match" id="passwordMatch">
+            <span class="match"><i class="fas fa-check-circle"></i> Passwords match</span>
+            <span class="no-match"><i class="fas fa-times-circle"></i> Passwords do not match</span>
+          </div>
+        </div>
+
+        <div class="terms">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+        </div>
+
+        <button type="submit" class="btn-signup" id="signupButton">Create Account</button>
+      </form>
+
+      <div class="divider"><span>Or sign up with</span></div>
+
+      <div class="social-login">
+        <div class="social-btn google"><i class="fab fa-google"></i></div>
+        <div class="social-btn facebook"><i class="fab fa-facebook-f"></i></div>
+        <div class="social-btn linkedin"><i class="fab fa-linkedin-in"></i></div>
+      </div>
+
+   <div class="login-link">
+  Already have an account? <a href="login.php">Log In</a>
+</div>
+
+    </div>
+  </div>
+
+  <!-- Email Verification Modal -->
+  <div class="verification-modal" id="verificationModal">
+    <div class="verification-content">
+      <h2>Verify Your Email</h2>
+      <p>We've sent a 6-digit verification code to <span id="userEmail" style="font-weight: 600; color: #6a11cb;">your@email.com</span></p>
+      
+      <form id="verificationForm">
+        <div class="verification-code">
+          <input type="text" maxlength="1" pattern="[0-9]" required>
+          <input type="text" maxlength="1" pattern="[0-9]" required>
+          <input type="text" maxlength="1" pattern="[0-9]" required>
+          <input type="text" maxlength="1" pattern="[0-9]" required>
+          <input type="text" maxlength="1" pattern="[0-9]" required>
+          <input type="text" maxlength="1" pattern="[0-9]" required>
+        </div>
+        
+        <button type="submit" class="btn-signup" id="verifyButton" style="width: 100%;">
+          Verify & Create Account
+        </button>
+      </form>
+      
+      <div class="resend-code">
+        Didn't receive the code? <a id="resendCode">Resend code</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Inline JavaScript -->
+  <script>
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const nameInput = document.getElementById('name');
+            const emailInput = document.getElementById('email');
+            const mobileInput = document.getElementById('mobile');
+            const passwordInput = document.getElementById('password');
+            const confirmPasswordInput = document.getElementById('confirmPassword');
+            const passwordToggle = document.getElementById('passwordToggle');
+            const confirmPasswordToggle = document.getElementById('confirmPasswordToggle');
+            const passwordMatch = document.getElementById('passwordMatch');
+            const usernameValidation = document.getElementById('usernameValidation');
+            const mobileValidation = document.getElementById('mobileValidation');
+            const usernameRules = document.getElementById('usernameRules');
+            const signupForm = document.getElementById('signupForm');
+            const signupButton = document.getElementById('signupButton');
+            const messageDiv = document.getElementById('message');
+            const verificationModal = document.getElementById('verificationModal');
+            const userEmailSpan = document.getElementById('userEmail');
+            const resendCodeLink = document.getElementById('resendCode');
+            const verifyButton = document.getElementById('verifyButton');
+            const verificationInputs = document.querySelectorAll('.verification-code input');
+            
+            // Store user data temporarily for verification
+            let userData = {};
+            
+            // Username validation (Instagram-style rules)
+            nameInput.addEventListener('focus', function() {
+                usernameRules.style.display = 'block';
+            });
+            
+            nameInput.addEventListener('blur', function() {
+                usernameRules.style.display = 'none';
+            });
+            
+            nameInput.addEventListener('input', function() {
+                validateUsername(this.value);
+            });
+            
+            function validateUsername(username) {
+                // Instagram username rules:
+                // 1. Must be between 1 and 30 characters
+                // 2. Can contain letters, numbers, periods, underscores
+                // 3. Cannot contain special characters or spaces
+                // 4. Cannot contain only numbers
+                
+                const usernameRegex = /^(?![0-9]+$)[a-zA-Z0-9._]{1,30}$/;
+                const isValid = usernameRegex.test(username);
+                
+                usernameValidation.style.display = 'block';
+                
+                if (isValid) {
+                    usernameValidation.querySelector('.valid').style.display = 'inline';
+                    usernameValidation.querySelector('.invalid').style.display = 'none';
+                    return true;
+                } else {
+                    usernameValidation.querySelector('.valid').style.display = 'none';
+                    usernameValidation.querySelector('.invalid').style.display = 'inline';
+                    return false;
+                }
+            }
+            
+            // Mobile number validation
+            mobileInput.addEventListener('input', function() {
+                validateMobile(this.value);
+            });
+            
+            function validateMobile(mobile) {
+                // Simple mobile validation - can be enhanced based on requirements
+                const mobileRegex = /^[0-9]{10,15}$/;
+                const isValid = mobileRegex.test(mobile.replace(/\D/g, ''));
+                
+                mobileValidation.style.display = 'block';
+                
+                if (isValid) {
+                    mobileValidation.querySelector('.valid').style.display = 'inline';
+                    mobileValidation.querySelector('.invalid').style.display = 'none';
+                    return true;
+                } else {
+                    mobileValidation.querySelector('.valid').style.display = 'none';
+                    mobileValidation.querySelector('.invalid').style.display = 'inline';
+                    return false;
+                }
+            }
+            
+            // Password toggle visibility
+            passwordToggle.addEventListener('click', function() {
+                togglePasswordVisibility(passwordInput, passwordToggle);
+            });
+            
+            // Confirm password toggle visibility
+            confirmPasswordToggle.addEventListener('click', function() {
+                togglePasswordVisibility(confirmPasswordInput, confirmPasswordToggle);
+            });
+            
+            function togglePasswordVisibility(inputElement, toggleIcon) {
+                if (inputElement.type === 'password') {
+                    inputElement.type = 'text';
+                    toggleIcon.classList.remove('fa-eye');
+                    toggleIcon.classList.add('fa-eye-slash');
+                } else {
+                    inputElement.type = 'password';
+                    toggleIcon.classList.remove('fa-eye-slash');
+                    toggleIcon.classList.add('fa-eye');
+                }
+            }
+            
+            // Check password match
+            confirmPasswordInput.addEventListener('input', function() {
+                checkPasswordMatch();
+            });
+            
+            passwordInput.addEventListener('input', function() {
+                checkPasswordMatch();
+            });
+            
+            function checkPasswordMatch() {
+                if (passwordInput.value && confirmPasswordInput.value) {
+                    passwordMatch.style.display = 'block';
+                    
+                    if (passwordInput.value === confirmPasswordInput.value) {
+                        passwordMatch.querySelector('.match').style.display = 'inline';
+                        passwordMatch.querySelector('.no-match').style.display = 'none';
+                        return true;
+                    } else {
+                        passwordMatch.querySelector('.match').style.display = 'none';
+                        passwordMatch.querySelector('.no-match').style.display = 'inline';
+                        return false;
+                    }
+                } else {
+                    passwordMatch.style.display = 'none';
+                    return false;
+                }
+            }
+            
+            // Form validation before submission
+            signupForm.addEventListener('input', function() {
+                const isUsernameValid = validateUsername(nameInput.value);
+                const isMobileValid = validateMobile(mobileInput.value);
+                const isPasswordMatch = checkPasswordMatch();
+                const isEmailValid = emailInput.value.trim() !== '';
+                const isTermsChecked = document.getElementById('terms').checked;
+                
+                if (isUsernameValid && isPasswordMatch && isEmailValid && isTermsChecked && isMobileValid) {
+                    signupButton.disabled = false;
+                } else {
+                    signupButton.disabled = true;
+                }
+            });
+            
+            // Form submission
+            signupForm.addEventListener('submit', function(event) {
+                event.preventDefault();
+                
+                const name = nameInput.value.trim();
+                const email = emailInput.value.trim();
+                const mobile = mobileInput.value.trim();
+                const password = passwordInput.value.trim();
+                const confirmPassword = confirmPasswordInput.value.trim();
+                const terms = document.getElementById('terms').checked;
+                
+                // ===============================
+                // 1️⃣ Existing validations
+                // ===============================
+                if (!name || !email || !mobile || !password || !confirmPassword) {
+                    showMessage('All fields are required!', 'error');
+                    return;
+                }
+
+                if (!terms) {
+                    showMessage('You must accept the terms and conditions', 'error');
+                    return;
+                }
+
+                if (!validateUsername(name)) {
+                    showMessage('Please enter a valid username following the rules', 'error');
+                    return;
+                }
+
+                if (!validateMobile(mobile)) {
+                    showMessage('Please enter a valid mobile number', 'error');
+                    return;
+                }
+
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailPattern.test(email)) {
+                    showMessage('Please enter a valid email address', 'error');
+                    return;
+                }
+
+                if (password.length < 8) {
+                    showMessage('Password must be at least 8 characters long', 'error');
+                    return;
+                }
+
+                if (password !== confirmPassword) {
+                    showMessage('Passwords do not match!', 'error');
+                    return;
+                }
+
+                // Store user data for verification
+                userData = { name, email, mobile, password };
+
+                // ===============================
+                // 2️⃣ Send verification email via PHP
+                // ===============================
+                showMessage('Sending verification code...', 'success');
+                
+                // Create FormData object to properly send form data
+                const formData = new FormData();
+                formData.append('email', email);
+                formData.append('username', name);
+                formData.append('password', password);
+                formData.append('mobile', mobile);
+                
+fetch('send_verification.php', {
+    method: 'POST',
+    body: formData,
+    credentials: 'include'   // ✅ Send session cookie
+})
+
+                .then(response => response.json())
+                .then(data => {
+                    if(data.status === 'success'){
+                        // ✅ Email sent successfully, show verification modal
+                        userEmailSpan.textContent = email;
+                        verificationModal.style.display = 'flex';
+                        showMessage('Verification code sent to your email!', 'success');
+                        
+                        // For debugging, show the code if it's returned
+if (data.code_debug) {
+    console.log('Verification code:', data.code_debug);
+}
+                    } else {
+                        showMessage(data.message || 'Failed to send verification email', 'error');
+                    }
+                })
+                .catch(err => {
+                    console.error(err);
+                    showMessage('Error sending verification email', 'error');
+                });
+            });
+            
+            // Verification code input handling
+            verificationInputs.forEach((input, index) => {
+                input.addEventListener('input', function() {
+                    if (this.value.length === 1 && index < verificationInputs.length - 1) {
+                        verificationInputs[index + 1].focus();
+                    }
+                    
+                    // Auto-submit if all fields are filled
+                    const allFilled = Array.from(verificationInputs).every(input => input.value.length === 1);
+                    if (allFilled) {
+                        verifyButton.click();
+                    }
+                });
+                
+                input.addEventListener('keydown', function(e) {
+                    if (e.key === 'Backspace' && this.value === '' && index > 0) {
+                        verificationInputs[index - 1].focus();
+                    }
+                });
+            });
+            
+            
+// Verify button handler
+verifyButton.addEventListener('click', function(e) {
+    e.preventDefault(); // Prevent form submission
+    
+    const verificationCode = Array.from(verificationInputs)
+        .map(input => input.value)
+        .join('');
+
+    if (verificationCode.length !== 6) {
+        showMessage('Please enter the complete verification code', 'error');
+        return;
+    }
+
+    if (!userData.email) {
+        showMessage('Email not found. Please sign up again.', 'error');
+        return;
+    }
+
+    // Add user data to the form data for database insertion
+    const formData = new FormData();
+    formData.append('email', userData.email);
+    formData.append('code', verificationCode);
+    formData.append('username', userData.name);
+    formData.append('password', userData.password);
+    formData.append('mobile', userData.mobile);
+    formData.append('action', 'verify_and_register'); // Add action parameter
+
+fetch('verify_code.php', {
+    method: 'POST',
+    body: formData,
+    credentials: 'include'   // ✅ Send session cookie
+})
+
+    .then(res => res.json())
+    .then(data => {
+        if (data.status === 'success') {
+            // ✅ Verification successful and user registered - redirect to success page
+            showMessage('Account created successfully! Redirecting...', 'success');
+            setTimeout(() => {
+                window.location.href = 'success.html';
+            }, 1500);
+        } else {
+            showMessage(data.message || 'Invalid verification code', 'error');
+        }
+    })
+    .catch(err => {
+        console.error(err);
+        showMessage('Error verifying code', 'error');
+    });
+});
+
+            
+            // Resend code functionality
+            resendCodeLink.addEventListener('click', function() {
+                showMessage('Sending new verification code...', 'success');
+                
+                const formData = new FormData();
+                formData.append('email', userData.email);
+                formData.append('resend', 'true');
+                
+                fetch('send_verification.php', {
+                    method: 'POST',
+                    body: formData
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if(data.status === 'success'){
+                        showMessage('Verification code sent again!', 'success');
+                    } else {
+                        showMessage(data.message || 'Failed to send verification code', 'error');
+                    }
+                })
+                .catch(err => {
+                    console.error(err);
+                    showMessage('Error sending verification code', 'error');
+                });
+            });
+            
+            // Show message function
+            function showMessage(text, type) {
+                messageDiv.textContent = text;
+                messageDiv.className = 'message ' + type;
+                messageDiv.style.display = 'block';
+                
+                // Hide message after 5 seconds
+                setTimeout(function() {
+                    messageDiv.style.display = 'none';
+                }, 5000);
+            }
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                if (event.target === verificationModal) {
+                    verificationModal.style.display = 'none';
+                }
+            });
+        });
+
+  </script>
+</body>
+</html>

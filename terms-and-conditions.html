@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms & Conditions</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8fafc;
+      color: #334155;
+    }
+    .container {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    }
+    li {
+      margin-bottom: 1rem;
+      padding-left: 1.5rem;
+      text-indent: -1.5rem;
+    }
+    li:before {
+      color: #3b82f6;
+      font-weight: bold;
+    }
+    .highlight-box {
+      background-color: #f0f9ff;
+      border-left: 4px solid #3b82f6;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .scroll-container {
+      max-height: 70vh;
+      overflow-y: auto;
+      padding-right: 1rem;
+    }
+    /* Custom scrollbar */
+    .scroll-container::-webkit-scrollbar {
+      width: 6px;
+    }
+    .scroll-container::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+    .scroll-container::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 3px;
+    }
+    .scroll-container::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="flex items-center justify-between mb-6">
+      <h1 class="text-3xl font-bold text-blue-600 flex items-center">
+        <i class="fas fa-file-contract mr-3"></i> Terms & Conditions
+      </h1>
+      <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">Version 1.0</span>
+    </div>
+    
+    <p class="text-gray-600 mb-6">Please read these terms carefully before purchasing tickets or attending our event.</p>
+    
+    <div class="scroll-container">
+      <ol class="list-decimal list-inside space-y-4 text-base leading-relaxed">
+        <li class="hover:bg-blue-50 p-2 rounded transition">No entry will be allowed for individuals who appear intoxicated or under the influence of alcohol.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Dinner will be served strictly between <span class="font-semibold text-blue-600">6:00 PM and 09:30 PM</span>.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Guests are advised to arrive on time.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Entry is ticket-based for all guests, including children of all age groups.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">No free entry for children.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">All guests (including children) must present valid tickets at the entrance.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Tickets are <span class="font-semibold text-red-500">non-refundable</span> under any circumstances.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Please confirm your availability before making a purchase.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">The organizers reserve the right to deny entry or remove individuals whose behavior is disruptive or violates event rules.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Organizers are not responsible for any injury, damage, or personal loss during the event.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Food is served for dine-in only. Outside food, sharing plates, packing leftovers, or wasting food is strictly prohibited.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Each guest is entitled to a maximum dining time of <span class="font-semibold">60 minutes</span> from the time of service.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">The unlimited menu includes biryani and selected accompaniments. Premium items, if any, may be charged separately.</li>
+        <li class="hover:bg-blue-50 p-2 rounded transition">Photography and videography may be conducted during the event and used for promotional purposes.</li>
+      </ol>
+
+      <div class="highlight-box mt-6">
+        <div class="flex items-start">
+          <i class="fas fa-exclamation-circle text-blue-500 mt-1 mr-3"></i>
+          <div>
+            <p class="font-semibold text-blue-800 mb-2">Important Notice</p>
+            <p class="text-sm">By purchasing tickets and attending the event, you acknowledge that you have read, understood, and agreed to these terms and conditions.</p>
+            <p class="text-sm mt-2 italic text-gray-600">Note: Organizers reserve the right to modify these terms without prior notice.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="mt-8 flex flex-col sm:flex-row justify-between items-center border-t pt-6">
+      <div class="flex items-center mb-4 sm:mb-0">
+        <input type="checkbox" id="agree" class="w-5 h-5 text-blue-600 rounded focus:ring-blue-500">
+        <label for="agree" class="ml-2 text-sm font-medium">I have read and agree to the Terms & Conditions</label>
+      </div>
+<button onclick="window.location.href='https://hotelpavieshpark.in/'" 
+  id="continueBtn" disabled 
+  class="bg-gray-300 text-gray-600 px-6 py-2 rounded-lg font-medium cursor-not-allowed transition">
+  Continue
+</button>
+
+    </div>
+  </div>
+
+  <script>
+    const agreeCheckbox = document.getElementById('agree');
+    const continueBtn = document.getElementById('continueBtn');
+    
+    agreeCheckbox.addEventListener('change', function() {
+      if(this.checked) {
+        continueBtn.disabled = false;
+        continueBtn.classList.remove('bg-gray-300', 'text-gray-600', 'cursor-not-allowed');
+        continueBtn.classList.add('bg-blue-600', 'text-white', 'hover:bg-blue-700', 'cursor-pointer');
+      } else {
+        continueBtn.disabled = true;
+        continueBtn.classList.add('bg-gray-300', 'text-gray-600', 'cursor-not-allowed');
+        continueBtn.classList.remove('bg-blue-600', 'text-white', 'hover:bg-blue-700', 'cursor-pointer');
+      }
+    });
+    
+    continueBtn.addEventListener('click', function() {
+      alert('Thank you for accepting our Terms & Conditions!');
+      // Here you would typically redirect or proceed with the next step
+    });
+
+  </script>
+</body>
+</html>
